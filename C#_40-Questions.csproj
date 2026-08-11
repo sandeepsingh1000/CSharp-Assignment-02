@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{69AAEA2C-F52C-45FF-8260-0B7FEC05F271}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>C__40_Questions</RootNamespace>
+    <AssemblyName>C#_40-Questions</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Q10_simpleCalculator.cs" />
+    <Compile Include="Q11_Printnum_1to_10.cs" />
+    <Compile Include="Q12_SumofnNums.cs" />
+    <Compile Include="Q13-Factorialusingfor.cs" />
+    <Compile Include="Q14_Multiplication.cs" />
+    <Compile Include="Q15_Reversenumber.cs" />
+    <Compile Include="Q16_Primeusingfor.cs" />
+    <Compile Include="Q17_SumofDigits.cs" />
+    <Compile Include="Q18_printevenNum.cs" />
+    <Compile Include="Q19patternStar.cs" />
+    <Compile Include="Q1_CheckEvenOdd.cs" />
+    <Compile Include="Q20_ArraySum.cs" />
+    <Compile Include="Q21_print1_to_10while.cs" />
+    <Compile Include="Q22_SumofNnum.cs" />
+    <Compile Include="Q23_countDigits.cs" />
+    <Compile Include="Q24_checkPalinderome.cs" />
+    <Compile Include="Q25_GCD.cs" />
+    <Compile Include="Q26_Fibonacci.cs" />
+    <Compile Include="Q27_countVowels.cs" />
+    <Compile Include="Q28_PowerusingWhile.cs" />
+    <Compile Include="Q29_ArrayMax.cs" />
+    <Compile Include="Q2_Large2nums.cs" />
+    <Compile Include="Q30_countdown.cs" />
+    <Compile Include="Q31_printnums1to10usingdowhile.cs" />
+    <Compile Include="Q32_SumofDigitsdowhile.cs" />
+    <Compile Include="Q33_MenuDrive.cs" />
+    <Compile Include="Q34_validinputrange.cs" />
+    <Compile Include="Q35_ReverseNumber.cs" />
+    <Compile Include="Q36_Armstrong.cs" />
+    <Compile Include="Q37_printmultipleof_5s.cs" />
+    <Compile Include="Q38_SimpleATMwithdrawn.cs" />
+    <Compile Include="Q39_guessNumber.cs" />
+    <Compile Include="Q3_Larget_3.cs" />
+    <Compile Include="Q40_printtabledowhile.cs" />
+    <Compile Include="Q4_Check_+ve_-ve.cs" />
+    <Compile Include="Q5_CheckLeapYear.cs" />
+    <Compile Include="Q6_Check_vowel&amp;Consonent.cs" />
+    <Compile Include="Q7_GradeCalculator.cs" />
+    <Compile Include="Q8_CheckEligible tovote.cs" />
+    <Compile Include="Q9_check_divisible_by3&amp;5.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
